@@ -13,7 +13,7 @@ public class ShoppingCart {
     public double getTotalPrice(){     // стоимость без скидок
         double price = 0;
         for (int i =0; i < elements.length; i++){
-            price = price + elements[i].Price();
+            price = price + elements[i].price();
         }
         return price;
     }
@@ -21,7 +21,7 @@ public class ShoppingCart {
     public double getDiscountedPrice(){
         double price = 0;
         for (int i =0; i < elements.length; i++) {
-            double priceProduct = elements[i].Price();
+            double priceProduct = elements[i].price();
             double discount = ((Discountable) elements[i]).getDiscount();
             double priceOfDiscount = priceProduct - (priceProduct - discount / 100);
             price = price + priceOfDiscount;
@@ -33,7 +33,7 @@ public class ShoppingCart {
         double price = 0;
         for (int i = 0; i < elements.length; i++){
             if (elements[i].isVegetarian()) {
-                price = price + elements[i].Price();
+                price = price + elements[i].price();
             }
         }
         return price;

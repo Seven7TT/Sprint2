@@ -11,8 +11,8 @@ public abstract class Food {
     };
 
 
-    public double Price() {
-        return amount* price;  // стоимость без скидок
+    public double price() {
+        return amount * price;  // стоимость без скидок
     }
 
     public boolean isVegetarian() {

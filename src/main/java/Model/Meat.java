@@ -8,7 +8,7 @@ public class Meat extends model.Food implements model.Discountable {
     }
 
     @Override
-    public double Price() {
+    public double price() {
         return this.amount * this.price;
     }
 
